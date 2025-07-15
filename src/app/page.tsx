@@ -27,9 +27,8 @@ export default function Home() {
         <section className="relative h-[80vh] min-h-[500px] w-full flex items-center justify-center text-white">
           <div className="absolute inset-0 bg-black/50 z-10" />
           <Image
-            src="https://placehold.co/1920x1080.png"
+            src="https://alhassan-lab.github.io/adConnect/images/dove3.jpg"
             alt="Digital Innovation"
-            data-ai-hint="digital innovation tech grids"
             fill
             className="object-cover"
             priority
