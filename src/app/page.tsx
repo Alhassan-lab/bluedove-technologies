@@ -24,20 +24,12 @@ export default function Home() {
     <div className="flex flex-col min-h-dvh">
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative h-[80vh] min-h-[500px] w-full flex items-center justify-center text-white">
-          <div className="absolute inset-0 bg-black/50 z-10" />
-          <Image
-            src="https://alhassan-lab.github.io/adConnect/images/dove3.jpg"
-            alt="Digital Innovation"
-            fill
-            className="object-cover"
-            priority
-          />
+        <section className="relative w-full flex items-center justify-center bg-primary text-primary-foreground py-20 md:py-32">
           <div className="relative z-20 text-center p-4">
             <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight drop-shadow-md">
               BlueDove Technologies
             </h1>
-            <p className="mt-4 text-lg md:text-2xl text-gray-200 drop-shadow-md">
+            <p className="mt-4 text-lg md:text-2xl text-primary-foreground/80 drop-shadow-md">
               We Tech Ideas.
             </p>
             <div className="mt-8 flex justify-center gap-4">
