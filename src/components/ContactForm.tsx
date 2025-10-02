@@ -58,7 +58,7 @@ export function ContactForm() {
             <FormItem>
               <FormLabel>Full Name</FormLabel>
               <FormControl>
-                <Input placeholder="John Doe" {...field} />
+                <Input placeholder="Abdullahi Alhassan" {...field} />
               </FormControl>
               <FormMessage />
             </FormItem>
