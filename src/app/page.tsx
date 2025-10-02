@@ -15,7 +15,7 @@ const services = [
 ];
 
 const testimonials = [
-  { name: 'John Doe', role: 'CEO, Innovate Inc.', avatar: 'JD', image: 'https://placehold.co/100x100.png', dataAiHint: 'man face', testimonial: 'BlueDove transformed our digital presence. Their team is knowledgeable, responsive, and truly a partner in our success.' },
+  { name: 'Mishelle Dada', role: 'CEO WebOps Software Solution', avatar: 'MD', image: 'https://placehold.co/100x100.png', dataAiHint: 'man face', testimonial: 'BlueDove transformed our digital presence. Their team is knowledgeable, responsive, and truly a partner in our success.' },
   { name: 'Jane Smith', role: 'CTO, TechForward', avatar: 'JS', image: 'https://placehold.co/100x100.png', dataAiHint: 'woman face', testimonial: 'The best tech partner we have ever worked with. Their expertise in software engineering is unparalleled.' },
 ];
 
