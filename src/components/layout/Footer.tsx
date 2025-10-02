@@ -36,8 +36,8 @@ export function Footer() {
             <h3 className="font-semibold mb-4">Contact</h3>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>info@bluedove.tech</li>
-              <li>+1 (555) 123-4567</li>
-              <li>123 Tech Avenue, Innovation City, 12345</li>
+              <li>+234 810 978 7393</li>
+              <li>Behind Ikon Allah Plaza, Western By Pass Minna Niger State</li>
             </ul>
           </div>
           <div>

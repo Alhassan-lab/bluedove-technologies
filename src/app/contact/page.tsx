@@ -43,7 +43,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold">Our Office</h3>
-                  <p className="text-muted-foreground">123 Tech Avenue, Innovation City, 12345</p>
+                  <p className="text-muted-foreground">Behind Ikon Allah Plaza, Western By Pass Minna Niger State</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">
@@ -61,7 +61,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-lg font-semibold">Call Us</h3>
-                  <p className="text-muted-foreground">+1 (555) 123-4567</p>
+                  <p className="text-muted-foreground">+234 810 978 7393</p>
                 </div>
               </div>
             </div>
